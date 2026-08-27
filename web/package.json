@@ -1,0 +1,14 @@
+{
+  "name": "aquatic-genetic-target-evidence-vault-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "vite": "8.2.2"
+  }
+}
